@@ -1,5 +1,120 @@
 
 /* GOOGLE FONT */
+/* HEADER */
+.header {
+    width: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 100;
+    background: rgba(248, 243, 235, 0.95);
+    box-shadow: 0 3px 15px rgba(70, 45, 25, 0.06);
+}
+
+/* NAVBAR */
+.navbar {
+    max-width: 1200px;
+    margin: auto;
+    padding: 15px 30px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+/* BRAND */
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    text-decoration: none;
+}
+
+/* LOGO GAMBAR */
+.logo-img {
+    width: 60px;
+    height: 60px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 3px solid #c29a60;
+    padding: 3px;
+    background: white;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+    transition: 0.3s;
+}
+
+.logo-img:hover {
+    transform: scale(1.08);
+}
+
+/* TULISAN BRAND */
+.brand-text h2 {
+    font-family: 'Playfair Display', serif;
+    color: #694b37;
+    font-size: 25px;
+    margin: 0;
+}
+
+.brand-text h2 span {
+    color: #c29a60;
+}
+
+.brand-text small {
+    font-family: 'Poppins', sans-serif;
+    font-size: 10px;
+    color: #958477;
+    letter-spacing: 2px;
+}
+
+/* MENU */
+.nav-menu {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    list-style: none;
+}
+
+.nav-menu a {
+    text-decoration: none;
+    color: #38271e;
+    font-family: 'Poppins', sans-serif;
+    font-size: 13px;
+    transition: 0.3s;
+}
+
+.nav-menu a:hover {
+    color: #c29a60;
+}
+
+/* RESPONSIVE HP */
+@media (max-width: 768px) {
+
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+        padding: 15px;
+    }
+
+    .logo-img {
+        width: 50px;
+        height: 50px;
+    }
+
+    .brand-text h2 {
+        font-size: 22px;
+    }
+
+    .nav-menu {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    .nav-menu a {
+        font-size: 11px;
+    }
+
+}
+
 * {
     margin: 0;
     padding: 0;
